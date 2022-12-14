@@ -3,6 +3,8 @@
 |-----|----|-------|-------|-----|
 |1|Pavan S Pattar|Near Balaji hostel belgav|Playing cricket|![Snapchat-1073151009](https://user-images.githubusercontent.com/120178517/207321827-dbe21dec-b2e8-47fd-9d07-b089f14247d8.jpg)
 
-|2|Akhileshgouda|kle boys hostel|playing video games|<img src https://user-images.githubusercontent.com/120178517/207322389-687b256a-86e9-4f67-b324-cceabda8a680.jpg) mm
+|2|Akhileshgouda|kle boys hostel|playing video games|
+![IMG-20221213-WA0004](https://user-images.githubusercontent.com/120178517/207497148-f2e9efa3-5f10-4191-bef9-7bbea3ecb8ab.jpg)
+mm
 
 |3|akash chavan|BCM hostel belagavi|playing games|![IMG-20221213-WA0005](https://user-images.githubusercontent.com/120178517/207322869-41d14a78-ba80-4cb5-b85b-f0eb3b680347.jpg)
