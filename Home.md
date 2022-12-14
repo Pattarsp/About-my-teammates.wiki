@@ -1,7 +1,7 @@
 # About-my-teammates 
 |SL.no|Name|Address|Hobbies|Photo|
 |-----|----|-------|-------|-----|
-|1|Pavan S Pattar|Near Balaji hostel belgav|Playing cricket|![Snapchat-1073151009](https://user-images.githubusercontent.com/120178517/207321827-dbe21dec-b2e8-47fd-9d07-b089f14247d8.jpg)
+|1|Pavan S Pattar|Near Balaji hostel belgav|Playing cricket|<img src="https://user-images.githubusercontent.com/120178517/207321827-dbe21dec-b2e8-47fd-9d07-b089f14247d8.jpg?w=2000" height="100" width="100"/>
 
 |2|Akhileshgouda|kle boys hostel|playing video games|
 ![IMG-20221213-WA0004](https://user-images.githubusercontent.com/120178517/207497148-f2e9efa3-5f10-4191-bef9-7bbea3ecb8ab.jpg)
